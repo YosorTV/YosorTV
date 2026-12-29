@@ -75,8 +75,7 @@ const yevhenii = {
 
 | Product | What it is | My part |
 | --- | --- | --- |
-| **Beacon52** | Port-call management SaaS (public clients include Neste, Stolt Tankers) | Voyage, vessel and cargo modules, RBAC, real-time collaboration over SignalR |
-| **Bunker Suite** | Bunker-trading SaaS for brokers, traders and suppliers | Fullstack features on .NET (CQRS, event sourcing) and React 18, Playwright E2E |
+| **Solvexus** | Maritime SaaS: a port-call management platform and a bunker-trading platform for brokers, traders and suppliers | Voyage, vessel and cargo modules, RBAC, real-time collaboration over SignalR; fullstack features on .NET (CQRS, event sourcing) and React 18, Playwright E2E |
 | **CYSafe** | Safety-management platform | Two Flutter apps shipped to the stores, React CRM portal on a .NET backend |
 | **Lenovo Studio AI** | Internal generative-AI content platform for Lenovo marketing | Frontend architecture, CopyAI integration |
 | **KUSH Jewelry** | [kush.jewelry](https://www.kush.jewelry/en): jewelry e-commerce (freelance, 2024) | Built it fullstack as sole developer: Next.js 14, Strapi, DaisyUI, Cloudinary, Resend, LiqPay, Nova Post, bilingual UA / EN; Vercel + AWS |
